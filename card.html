@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<meta charset="UTF-8">
+	<title>Главная - Видео</title>
+	<link rel="stylesheet" type="text/css" href="/css/styles.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+	<h1>ГЛАВНАЯ - ВИДЕО</h1>
+</head>
+<body>
+
+	<div class="logo-container">
+	<img src="img/logo.png" alt="Логотип сайта" class="logo">
+	</div>
+
+
+
+	<div class="sidebar-top">
+		<ul>
+
+		<li>
+				<input type="text" id="search-input"  tabindex="11" placeholder="Поиск...">
+				<button id="search-button" tabindex="12"><i class="fas fa-search"></i> Поиск</a></button>
+
+		</li>
+		<li><button tabindex="13"><a href="#"><i class="fas fa-user"></i> Вход</a></button></li>
+		<li><button tabindex="14"><a href="#"><i class="fas fa-cog"></i> Настройки</a></button></li>
+		</ul>
+			<div id="current-time" ></div>
+	</div>
+
+
+
+
+
+	<div class="sidebar-left">
+			<ul>
+			<li><button tabindex="20"><a href="/"><i class="fas fa-home"></i>Главная</a></button></li>
+			<li><button tabindex="21"><a href="#"><i class="fas fa-bookmark"></i>Закладки</a></button></li>
+			<li><button tabindex="22"><a href="#"><i class="fas fa-clock"></i>История</a></button></li>
+			<li><button tabindex="23"><a href="#"><i class="fas fa-fire"></i>Популярное</a></button></li>
+			<li><button tabindex="24"><a href="#"><i class="fas fa-film"></i>Фильмы</a></button></li>
+			<li><button tabindex="25"><a href="#"><i class="fas fa-podcast"></i>Сериалы</a></button></li>
+			<li><button tabindex="26"><a href="#"><i class="fas fa-smile"></i>Мультфильмы</a></button></li>
+			<li><button tabindex="27"><a href="#"><i class="fas fa-star"></i>Подборки</a></button></li>
+			<li><button tabindex="28"><a href="javascript:history.back()"><i class="fas fa-chevron-circle-left"></i>Назад</a></button></li>
+			</ul>
+	</div>
+
+<div class="main-content">
+  <div class="poster-card-play">
+    <img src="/content/img/poster1.jpg" alt="Постер 1" class="poster-image">
+    <h2 class="title">Постер 1</h2>
+    <p class="description">Описание постера 1</p>
+	<button class="play-button" tabindex="30">Воспроизведение</button>
+
+  </div>
+
+    <div class="video-container">
+        <video width="640" height="340" id="video-frame">
+            <source src="/video/videotest.mp4" type="video/mp4">
+        </video>
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+	<script src="js/play.js"></script>
+	<script src="js/bottons.js"></script>
+	<script src="js/time.js"></script>
+	<script src="js/search.js"></script>
+
+</body>
+</html>
