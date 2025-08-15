@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+</head>
+<body>
+<div class="sidebar-top">
+    <div class="logo-container">
+        <img src="img/logo.png" alt="Логотип сайта" class="logo">
+    </div>
+    <ul>
+        <li id="search">
+            <input type="text" id="search-input" tabindex="11" placeholder="Поиск...">
+        </li>
+        <li id="search_btn">
+            <button id="search-button" tabindex="12"><i class="fas fa-search"></i> Поиск</button>
+        </li>
+        <li id="login_btn">
+
+			  <button id="auth-button" tabindex="13" onclick="handleAuthButtonClick()"><i class="fas fa-user"></i> Войти</button>
+        </li>
+        <li id="config_btn">
+            <button tabindex="14"><i class="fas fa-cog"></i></button>
+        </li>
+        <li id="current-time"></li>
+    </ul>
+	<div id="search-results"></div> <!-- Контейнер для отображения результатов поиска -->
+</div>
+
+<!-- Модальное окно -->
+            <div id="authModal" class="modal" style="display: none;">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal()">&times;</span>
+                        <div id="modal-body">
+                        <!-- Здесь будет загружаться форма входа или регистрации -->
+                        </div>
+                        <button id="switch-to-register" type="button" onclick="switchToRegister()" style="display: none;">Зарегистрироваться</button>
+                        <button id="switch-to-login" type="button" onclick="switchToLogin()" style="display: none;">Войти</button>
+                </div>
+            </div>
+
+    <div class="main">
+        <div class="sidebar-left">
+            <ul>
+                <li><button id="search" tabindex="20" url="/api/v1/films?category=new" name="Новинки" ><a href=""><i class="fas fa-home"></i>Главная</a></button></li>
+                <li><button tabindex="21" url="/api/v1/user/bookmark?" name="Закладки"><a href="#"><i class="fas fa-bookmark"></i>Закладки</a></button></li>
+                <li><button tabindex="22" url="/api/v1/user/history?" name="История"><a href="#"><i class="fas fa-clock"></i>История</a></button></li>
+                <li><button tabindex="23" url="/api/v1/films?category=popular" name="Популярное"><a href="#"><i class="fas fa-fire"></i>Популярное</a></button></li>
+                <li><button tabindex="24" url="/api/v1/films?type=movie" name="Фильмы"><a href="#"><i class="fas fa-film"></i>Фильмы</a></button></li>
+                <li><button tabindex="25" url="/api/v1/films?type=series" name="Сериалы"><a href="#"><i class="fas fa-podcast"></i>Сериалы</a></button></li>
+                <li><button tabindex="26" url="/api/v1/films?genre=мультфтльм" name="Мультфильмы"><a href="#"><i class="fas fa-smile"></i>Мультфильмы</a></button></li>
+                <li><button tabindex="27" url="/api/v1/films?genre=боевик" name="Боевики"><a href="#"><i class="fas fa-star"></i>Подборки</a></button></li>
+                <!--<li><button tabindex="28" url="/api/v1/films?genre=боевик"><a href="javascript:history.back()"><i class="fas fa-chevron-circle-left"></i>Назад</a></button></li>-->
+            </ul>
+        </div>
+
+        <div class="content" id="content">
+            <div class="category" id="category-container">
+                <!-- Кнопки навигации и название категории будут добавлены сюда -->
+            </div>
+
+            <div class="posters" id="content-container">
+                <!-- Постеры будут добавлены сюда -->
+            </div>
+
+            <div class="footer" id = "footer">
+                <div class = "footer-content" id = "footer-container">
+                    <div class="name"> название фильма</div>
+                    <div class="relised"> 2055</div>
+                    <div class="counrty"> страна, страна</div>
+                    <div class="genry"> жанры, жанры</div>
+                    <div class="description"> описание фильма, описание фильма....</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="js/time.js"></script>
+    <script src="js/search.js"></script>
+    <script  src="js/content.js"></script>
+    <script  src="js/player.js"></script>
+</body>
+</html>
