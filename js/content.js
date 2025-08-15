@@ -48,7 +48,7 @@ async function loadContent(url) {
         // Настраиваем заголовки запроса
         const headers = new Headers();
         if (token) {
-            headers.append('Authorization', `Bearer ${token}`); // Добавляем токен в заголовок
+            headers.append('Authorization',  `Bearer ${token}`); // Добавляем токен в заголовок
         }
 
         // Логируем заголовки
